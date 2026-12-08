@@ -19,7 +19,7 @@ export const site = {
     number: '527861437927',
     display: '786 143 7927',
     messages: {
-      appointment: 'Hola, vi su página web y me gustaría agendar una cita.',
+      appointment: 'Buen día, ¿me podría dar horarios disponibles para cita, por favor?',
       service: (name) => `Hola, vi su página web y quiero preguntar por el servicio de ${name}.`,
       gallery: (label) => `Hola, vi en su página el corte "${label}" y quiero uno así. ¿Me dan cita?`,
       photo: 'Hola, vi su página web. Les mando la foto del corte que quiero para que me digan cómo queda y cuánto cuesta.',
