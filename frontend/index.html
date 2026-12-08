@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>The Magic Barber · Barbería en Ciudad Hidalgo, Michoacán</title>
+    <meta name="description" content="Barbería en Ciudad Hidalgo, Mich. Fades, cortes texturizados, diseños a navaja, barba y delineado. Niños Héroes 44. Pide tu cita por WhatsApp: 786 143 7927." />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph / redes. Al tener dominio, cambia og:image y og:url por URLs absolutas -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="The Magic Barber" />
+    <meta property="og:title" content="The Magic Barber · Barbería en Ciudad Hidalgo" />
+    <meta property="og:description" content="Fades, cortes texturizados, diseños a navaja, barba y delineado. Pide tu cita por WhatsApp." />
+    <meta property="og:image" content="/images/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/big-shoulders-latin.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/figtree-latin.woff2" crossorigin />
+    <link rel="preload" as="image" href="/images/corte-1.webp" fetchpriority="high" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HairSalon",
+        "name": "The Magic Barber",
+        "image": "/images/og.jpg",
+        "telephone": "+52 786 143 7927",
+        "priceRange": "$10 - $120 MXN",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Niños Héroes 44, Col. Niños Héroes",
+          "addressLocality": "Ciudad Hidalgo",
+          "addressRegion": "Michoacán",
+          "postalCode": "61154",
+          "addressCountry": "MX"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 19.695467, "longitude": -100.5492733 },
+        "hasMap": "https://maps.app.goo.gl/8vSYoE928ygPGb2M7",
+        "sameAs": ["https://www.instagram.com/themagic_barber34/"],
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "11:00", "closes": "14:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "16:00", "closes": "19:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "14:00" }
+        ]
+      }
+    </script>
+    <!-- Pantalla de carga: caramelo de barbero girando (solo la primera vez en la sesión) -->
+    <script>
+      try { if (sessionStorage.getItem('tmb-loader')) document.documentElement.classList.add('no-loader'); else document.documentElement.classList.add('is-loading') } catch (e) { document.documentElement.classList.add('no-loader') }
+    </script>
+    <style>
+      html.no-loader #loader { display: none; }
+      html.is-loading { overflow: hidden; }
+      #loader {
+        position: fixed; inset: 0; z-index: 1000;
+        display: grid; place-items: center; align-content: center; gap: 28px;
+        background: #0a0a0a;
+        transition: opacity .6s cubic-bezier(.16,1,.3,1), visibility .6s;
+      }
+      #loader.is-done { opacity: 0; visibility: hidden; }
+      #loader.is-done .pole { transform: scale(.92) translateY(-8px); }
+      .pole { display: grid; justify-items: center; transition: transform .6s cubic-bezier(.16,1,.3,1); filter: drop-shadow(0 18px 30px rgba(0,0,0,.6)); }
+      .pole__ball { width: 26px; height: 26px; border-radius: 50%; margin-bottom: -6px;
+        background: radial-gradient(circle at 35% 30%, #fff 0, #d9dde3 25%, #8d939d 70%, #4b5058 100%); }
+      .pole__cap { width: 66px; height: 16px; border-radius: 6px;
+        background: linear-gradient(90deg, #5d636c, #f1f3f6 35%, #c3c8cf 55%, #6b7179); }
+      .pole__glass { position: relative; width: 50px; height: 150px; overflow: hidden; border-radius: 3px;
+        background: repeating-linear-gradient(-45deg, #dc2a3c 0 10.6066px, #f5f5f4 10.6066px 21.2132px, #3b82f6 21.2132px 31.8198px, #f5f5f4 31.8198px 42.4264px) 0 0 / 60px 60px;
+        animation: tmb-spin .9s linear infinite; }
+      .pole__glass::after { content: ''; position: absolute; inset: 0;
+        background: linear-gradient(90deg, rgba(0,0,0,.55), rgba(0,0,0,0) 30%, rgba(255,255,255,.35) 45%, rgba(0,0,0,0) 60%, rgba(0,0,0,.6)); }
+      .loader__name { font: 800 22px/1 'Big Shoulders', 'Arial Narrow', sans-serif; letter-spacing: .02em; color: #f5f5f4; opacity: .9; }
+      @keyframes tmb-spin { to { background-position: 0 -60px; } }
+      @media (prefers-reduced-motion: reduce) { .pole__glass { animation-duration: 3s; } }
+    </style>
+  </head>
+  <body>
+    <div id="loader" role="status" aria-label="Cargando The Magic Barber">
+      <div class="pole" aria-hidden="true">
+        <span class="pole__ball"></span>
+        <span class="pole__cap"></span>
+        <span class="pole__glass"></span>
+        <span class="pole__cap"></span>
+      </div>
+      <p class="loader__name">The Magic Barber</p>
+    </div>
+    <script>
+      (function () {
+        var html = document.documentElement
+        if (!html.classList.contains('is-loading')) return
+        var start = Date.now(), MIN = 1500, MAX = 5000, done = false
+        function finish() {
+          if (done) return; done = true
+          var wait = Math.max(0, MIN - (Date.now() - start))
+          setTimeout(function () {
+            var el = document.getElementById('loader')
+            try { sessionStorage.setItem('tmb-loader', '1') } catch (e) {}
+            if (el) el.classList.add('is-done')
+            html.classList.remove('is-loading')
+            html.classList.add('is-ready')
+            setTimeout(function () { if (el) el.remove() }, 700)
+          }, wait)
+        }
+        window.addEventListener('load', finish)
+        setTimeout(finish, MAX)
+      })()
+    </script>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

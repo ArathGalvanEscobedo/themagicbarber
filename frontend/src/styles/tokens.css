@@ -1,0 +1,26 @@
+:root {
+  --bg: #0a0a0a;
+  --bg-2: #0e0e0e;
+  --surface: #131313;
+  --surface-2: #1b1b1b;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-2: rgba(255, 255, 255, 0.16);
+  --text: #f5f5f4;
+  --muted: #a3a3a3;      /* 8:1 sobre --bg */
+  --red: #dc2a3c;
+  --red-hover: #ef3a4c;
+  --blue: #3b82f6;
+  --metal: linear-gradient(180deg, #ffffff 0%, #eef0f3 42%, #b9bec7 78%, #8d939d 100%);
+  --pole: repeating-linear-gradient(-45deg, var(--red) 0 10.6066px, #f5f5f4 10.6066px 21.2132px, var(--blue) 21.2132px 31.8198px, #f5f5f4 31.8198px 42.4264px) 0 0 / 60px 60px;
+
+  --display: 'Big Shoulders', 'Arial Narrow', sans-serif;
+  --sans: 'Figtree', system-ui, sans-serif;
+
+  --container: 1240px;
+  --gutter: clamp(1.25rem, 4vw, 2rem);
+  --nav-h: 64px;
+  --r-sm: 8px;
+  --r: 12px;
+  --r-lg: 18px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
