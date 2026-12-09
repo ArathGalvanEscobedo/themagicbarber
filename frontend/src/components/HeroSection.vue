@@ -4,7 +4,6 @@ import { waLink } from '../utils/whatsapp.js'
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import Icon from './Icon.vue'
 
-const adult = site.services.find((s) => s.name === 'Corte adulto')
 const today = todayHours()
 
 /* Paralaje suave de la foto de fondo */
@@ -72,13 +71,6 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
           <div>
             <p class="strip__k">Citas</p>
             <a class="strip__v strip__link" :href="waLink()" target="_blank" rel="noopener noreferrer">WhatsApp {{ site.whatsapp.display }}</a>
-          </div>
-        </div>
-        <div class="strip__item">
-          <Icon name="tag" />
-          <div>
-            <p class="strip__k">Corte adulto</p>
-            <a class="strip__v strip__link" href="#precios">{{ adult?.price }}</a>
           </div>
         </div>
       </div>
@@ -155,7 +147,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 /* Franja de datos */
 .strip { border-block: 1px solid var(--line); background: var(--bg); }
 .strip__row { display: grid; }
-@media (min-width: 720px) { .strip__row { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 720px) { .strip__row { grid-template-columns: repeat(2, 1fr); } }
 .strip__item { display: flex; align-items: center; gap: 1rem; padding: 1.1rem 0; }
 .strip__item + .strip__item { border-top: 1px solid var(--line); }
 @media (min-width: 720px) {
